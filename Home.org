@@ -11,4 +11,11 @@ Zwischenprodukte und Produktionsketten (to be defined) Stahl, Kabel, Eiweiß, Ko
 
 **Gebäude (alle erforschbar in verschiedenen Ausbaustufen):** Wohmodul, Biotope, Fabrik, Raumstation( dient als Versorgungs- und Warendepot), Wahrzeichen (Gebäude) Schiffswerft (im All) (Space-Elevator)
 
+graph TD
+    A[Christmas] -->|Get money| B(Go shopping)
+    B --> C{Let me think}
+    C -->|One| D[Laptop]
+    C -->|Two| E[iPhone]
+    C -->|Three| F[fa:fa-car Car]
+
 
