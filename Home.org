@@ -19,3 +19,13 @@ graph TD
     C -->|Three| F[fa:fa-car Car]
 
 
+
+```mermaid
+  graph TD;
+      A-->B;
+      A-->C;
+      B-->D;
+      C-->D;
+```
+
+
