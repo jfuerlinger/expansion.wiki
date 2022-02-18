@@ -29,3 +29,12 @@ graph TD
 ```
 
 
+```mermaid
+graph TD
+    A[Christmas] -->|Get money| B(Go shopping)
+    B --> C{Let me think}
+    C -->|One| D[Sandy]
+    C -->|Two| E[iPhone]
+    C -->|Three| F[fa:fa-car Car]
+    C -->|Dani| F[fa:fa-car Car]
+```
